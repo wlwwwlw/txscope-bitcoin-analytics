@@ -1,0 +1,1157 @@
+[
+  {
+    "code": "local_001",
+    "description": "Объём транзакции",
+    "known": true,
+    "group": "T",
+    "index": 0
+  },
+  {
+    "code": "local_002",
+    "description": "Комиссия",
+    "known": true,
+    "group": "T",
+    "index": 1
+  },
+  {
+    "code": "local_003",
+    "description": "Смысл не установлен",
+    "known": false,
+    "group": "T",
+    "index": 2
+  },
+  {
+    "code": "local_004",
+    "description": "Количество входов",
+    "known": true,
+    "group": "T",
+    "index": 3
+  },
+  {
+    "code": "local_005",
+    "description": "Количество выходов",
+    "known": true,
+    "group": "T",
+    "index": 4
+  },
+  {
+    "code": "local_006",
+    "description": "Количество уникальных входных адресов",
+    "known": true,
+    "group": "T",
+    "index": 5
+  },
+  {
+    "code": "local_007",
+    "description": "Смысл не установлен",
+    "known": false,
+    "group": "T",
+    "index": 6
+  },
+  {
+    "code": "local_008",
+    "description": "Минимальное значение входа",
+    "known": true,
+    "group": "T",
+    "index": 7
+  },
+  {
+    "code": "local_009",
+    "description": "Максимальное значение входа",
+    "known": true,
+    "group": "T",
+    "index": 8
+  },
+  {
+    "code": "local_010",
+    "description": "Стандартное отклонение значений входов",
+    "known": true,
+    "group": "T",
+    "index": 9
+  },
+  {
+    "code": "local_011",
+    "description": "Среднее значение входов",
+    "known": true,
+    "group": "T",
+    "index": 10
+  },
+  {
+    "code": "local_012",
+    "description": "Корреляция Пирсона значений входов с их индексами",
+    "known": true,
+    "group": "T",
+    "index": 11
+  },
+  {
+    "code": "local_013",
+    "description": "Корреляция Спирмена значений входов с их индексами",
+    "known": true,
+    "group": "T",
+    "index": 12
+  },
+  {
+    "code": "local_014",
+    "description": "Количество уникальных выходных адресов",
+    "known": true,
+    "group": "T",
+    "index": 13
+  },
+  {
+    "code": "local_015",
+    "description": "Смысл не установлен",
+    "known": false,
+    "group": "T",
+    "index": 14
+  },
+  {
+    "code": "local_016",
+    "description": "Минимальное значение выхода",
+    "known": true,
+    "group": "T",
+    "index": 15
+  },
+  {
+    "code": "local_017",
+    "description": "Максимальное значение выхода",
+    "known": true,
+    "group": "T",
+    "index": 16
+  },
+  {
+    "code": "local_018",
+    "description": "Стандартное отклонение значений выходов",
+    "known": true,
+    "group": "T",
+    "index": 17
+  },
+  {
+    "code": "local_019",
+    "description": "Среднее значение выходов",
+    "known": true,
+    "group": "T",
+    "index": 18
+  },
+  {
+    "code": "local_020",
+    "description": "Корреляция Пирсона значений выходов с их индексами",
+    "known": true,
+    "group": "T",
+    "index": 19
+  },
+  {
+    "code": "local_021",
+    "description": "Корреляция Спирмена значений выходов с их индексами",
+    "known": true,
+    "group": "T",
+    "index": 20
+  },
+  {
+    "code": "local_022",
+    "description": "Минимум: суммарные поступления (входные адреса)",
+    "known": true,
+    "group": "H",
+    "index": 21
+  },
+  {
+    "code": "local_023",
+    "description": "Максимум: суммарные поступления (входные адреса)",
+    "known": true,
+    "group": "H",
+    "index": 22
+  },
+  {
+    "code": "local_024",
+    "description": "Стандартное отклонение: суммарные поступления (входные адреса)",
+    "known": true,
+    "group": "H",
+    "index": 23
+  },
+  {
+    "code": "local_025",
+    "description": "Среднее: суммарные поступления (входные адреса)",
+    "known": true,
+    "group": "H",
+    "index": 24
+  },
+  {
+    "code": "local_026",
+    "description": "Корреляция Пирсона с индексами: суммарные поступления (входные адреса)",
+    "known": true,
+    "group": "H",
+    "index": 25
+  },
+  {
+    "code": "local_027",
+    "description": "Корреляция Спирмена с индексами: суммарные поступления (входные адреса)",
+    "known": true,
+    "group": "H",
+    "index": 26
+  },
+  {
+    "code": "local_028",
+    "description": "Минимум: суммарные отправления (входные адреса)",
+    "known": true,
+    "group": "H",
+    "index": 27
+  },
+  {
+    "code": "local_029",
+    "description": "Максимум: суммарные отправления (входные адреса)",
+    "known": true,
+    "group": "H",
+    "index": 28
+  },
+  {
+    "code": "local_030",
+    "description": "Стандартное отклонение: суммарные отправления (входные адреса)",
+    "known": true,
+    "group": "H",
+    "index": 29
+  },
+  {
+    "code": "local_031",
+    "description": "Среднее: суммарные отправления (входные адреса)",
+    "known": true,
+    "group": "H",
+    "index": 30
+  },
+  {
+    "code": "local_032",
+    "description": "Корреляция Пирсона с индексами: суммарные отправления (входные адреса)",
+    "known": true,
+    "group": "H",
+    "index": 31
+  },
+  {
+    "code": "local_033",
+    "description": "Корреляция Спирмена с индексами: суммарные отправления (входные адреса)",
+    "known": true,
+    "group": "H",
+    "index": 32
+  },
+  {
+    "code": "local_034",
+    "description": "Минимум: доступный баланс (входные адреса)",
+    "known": true,
+    "group": "H",
+    "index": 33
+  },
+  {
+    "code": "local_035",
+    "description": "Максимум: доступный баланс (входные адреса)",
+    "known": true,
+    "group": "H",
+    "index": 34
+  },
+  {
+    "code": "local_036",
+    "description": "Стандартное отклонение: доступный баланс (входные адреса)",
+    "known": true,
+    "group": "H",
+    "index": 35
+  },
+  {
+    "code": "local_037",
+    "description": "Среднее: доступный баланс (входные адреса)",
+    "known": true,
+    "group": "H",
+    "index": 36
+  },
+  {
+    "code": "local_038",
+    "description": "Корреляция Пирсона с индексами: доступный баланс (входные адреса)",
+    "known": true,
+    "group": "H",
+    "index": 37
+  },
+  {
+    "code": "local_039",
+    "description": "Корреляция Спирмена с индексами: доступный баланс (входные адреса)",
+    "known": true,
+    "group": "H",
+    "index": 38
+  },
+  {
+    "code": "local_040",
+    "description": "Минимум: количество входящих транзакций (входные адреса)",
+    "known": true,
+    "group": "H",
+    "index": 39
+  },
+  {
+    "code": "local_041",
+    "description": "Максимум: количество входящих транзакций (входные адреса)",
+    "known": true,
+    "group": "H",
+    "index": 40
+  },
+  {
+    "code": "local_042",
+    "description": "Стандартное отклонение: количество входящих транзакций (входные адреса)",
+    "known": true,
+    "group": "H",
+    "index": 41
+  },
+  {
+    "code": "local_043",
+    "description": "Среднее: количество входящих транзакций (входные адреса)",
+    "known": true,
+    "group": "H",
+    "index": 42
+  },
+  {
+    "code": "local_044",
+    "description": "Корреляция Пирсона с индексами: количество входящих транзакций (входные адреса)",
+    "known": true,
+    "group": "H",
+    "index": 43
+  },
+  {
+    "code": "local_045",
+    "description": "Корреляция Спирмена с индексами: количество входящих транзакций (входные адреса)",
+    "known": true,
+    "group": "H",
+    "index": 44
+  },
+  {
+    "code": "local_046",
+    "description": "Минимум: количество исходящих транзакций (входные адреса)",
+    "known": true,
+    "group": "H",
+    "index": 45
+  },
+  {
+    "code": "local_047",
+    "description": "Максимум: количество исходящих транзакций (входные адреса)",
+    "known": true,
+    "group": "H",
+    "index": 46
+  },
+  {
+    "code": "local_048",
+    "description": "Стандартное отклонение: количество исходящих транзакций (входные адреса)",
+    "known": true,
+    "group": "H",
+    "index": 47
+  },
+  {
+    "code": "local_049",
+    "description": "Среднее: количество исходящих транзакций (входные адреса)",
+    "known": true,
+    "group": "H",
+    "index": 48
+  },
+  {
+    "code": "local_050",
+    "description": "Корреляция Пирсона с индексами: количество исходящих транзакций (входные адреса)",
+    "known": true,
+    "group": "H",
+    "index": 49
+  },
+  {
+    "code": "local_051",
+    "description": "Корреляция Спирмена с индексами: количество исходящих транзакций (входные адреса)",
+    "known": true,
+    "group": "H",
+    "index": 50
+  },
+  {
+    "code": "local_052",
+    "description": "Минимум: продолжительность активности (входные адреса)",
+    "known": true,
+    "group": "H",
+    "index": 51
+  },
+  {
+    "code": "local_053",
+    "description": "Максимум: продолжительность активности (входные адреса)",
+    "known": true,
+    "group": "H",
+    "index": 52
+  },
+  {
+    "code": "local_054",
+    "description": "Стандартное отклонение: продолжительность активности (входные адреса)",
+    "known": true,
+    "group": "H",
+    "index": 53
+  },
+  {
+    "code": "local_055",
+    "description": "Среднее: продолжительность активности (входные адреса)",
+    "known": true,
+    "group": "H",
+    "index": 54
+  },
+  {
+    "code": "local_056",
+    "description": "Корреляция Пирсона с индексами: продолжительность активности (входные адреса)",
+    "known": true,
+    "group": "H",
+    "index": 55
+  },
+  {
+    "code": "local_057",
+    "description": "Корреляция Спирмена с индексами: продолжительность активности (входные адреса)",
+    "known": true,
+    "group": "H",
+    "index": 56
+  },
+  {
+    "code": "local_058",
+    "description": "Минимум: суммарные поступления (выходные адреса)",
+    "known": true,
+    "group": "H",
+    "index": 57
+  },
+  {
+    "code": "local_059",
+    "description": "Максимум: суммарные поступления (выходные адреса)",
+    "known": true,
+    "group": "H",
+    "index": 58
+  },
+  {
+    "code": "local_060",
+    "description": "Стандартное отклонение: суммарные поступления (выходные адреса)",
+    "known": true,
+    "group": "H",
+    "index": 59
+  },
+  {
+    "code": "local_061",
+    "description": "Среднее: суммарные поступления (выходные адреса)",
+    "known": true,
+    "group": "H",
+    "index": 60
+  },
+  {
+    "code": "local_062",
+    "description": "Корреляция Пирсона с индексами: суммарные поступления (выходные адреса)",
+    "known": true,
+    "group": "H",
+    "index": 61
+  },
+  {
+    "code": "local_063",
+    "description": "Корреляция Спирмена с индексами: суммарные поступления (выходные адреса)",
+    "known": true,
+    "group": "H",
+    "index": 62
+  },
+  {
+    "code": "local_064",
+    "description": "Минимум: суммарные отправления (выходные адреса)",
+    "known": true,
+    "group": "H",
+    "index": 63
+  },
+  {
+    "code": "local_065",
+    "description": "Максимум: суммарные отправления (выходные адреса)",
+    "known": true,
+    "group": "H",
+    "index": 64
+  },
+  {
+    "code": "local_066",
+    "description": "Стандартное отклонение: суммарные отправления (выходные адреса)",
+    "known": true,
+    "group": "H",
+    "index": 65
+  },
+  {
+    "code": "local_067",
+    "description": "Среднее: суммарные отправления (выходные адреса)",
+    "known": true,
+    "group": "H",
+    "index": 66
+  },
+  {
+    "code": "local_068",
+    "description": "Корреляция Пирсона с индексами: суммарные отправления (выходные адреса)",
+    "known": true,
+    "group": "H",
+    "index": 67
+  },
+  {
+    "code": "local_069",
+    "description": "Корреляция Спирмена с индексами: суммарные отправления (выходные адреса)",
+    "known": true,
+    "group": "H",
+    "index": 68
+  },
+  {
+    "code": "local_070",
+    "description": "Минимум: доступный баланс (выходные адреса)",
+    "known": true,
+    "group": "H",
+    "index": 69
+  },
+  {
+    "code": "local_071",
+    "description": "Максимум: доступный баланс (выходные адреса)",
+    "known": true,
+    "group": "H",
+    "index": 70
+  },
+  {
+    "code": "local_072",
+    "description": "Стандартное отклонение: доступный баланс (выходные адреса)",
+    "known": true,
+    "group": "H",
+    "index": 71
+  },
+  {
+    "code": "local_073",
+    "description": "Среднее: доступный баланс (выходные адреса)",
+    "known": true,
+    "group": "H",
+    "index": 72
+  },
+  {
+    "code": "local_074",
+    "description": "Корреляция Пирсона с индексами: доступный баланс (выходные адреса)",
+    "known": true,
+    "group": "H",
+    "index": 73
+  },
+  {
+    "code": "local_075",
+    "description": "Корреляция Спирмена с индексами: доступный баланс (выходные адреса)",
+    "known": true,
+    "group": "H",
+    "index": 74
+  },
+  {
+    "code": "local_076",
+    "description": "Минимум: количество входящих транзакций (выходные адреса)",
+    "known": true,
+    "group": "H",
+    "index": 75
+  },
+  {
+    "code": "local_077",
+    "description": "Максимум: количество входящих транзакций (выходные адреса)",
+    "known": true,
+    "group": "H",
+    "index": 76
+  },
+  {
+    "code": "local_078",
+    "description": "Стандартное отклонение: количество входящих транзакций (выходные адреса)",
+    "known": true,
+    "group": "H",
+    "index": 77
+  },
+  {
+    "code": "local_079",
+    "description": "Среднее: количество входящих транзакций (выходные адреса)",
+    "known": true,
+    "group": "H",
+    "index": 78
+  },
+  {
+    "code": "local_080",
+    "description": "Корреляция Пирсона с индексами: количество входящих транзакций (выходные адреса)",
+    "known": true,
+    "group": "H",
+    "index": 79
+  },
+  {
+    "code": "local_081",
+    "description": "Корреляция Спирмена с индексами: количество входящих транзакций (выходные адреса)",
+    "known": true,
+    "group": "H",
+    "index": 80
+  },
+  {
+    "code": "local_082",
+    "description": "Минимум: количество исходящих транзакций (выходные адреса)",
+    "known": true,
+    "group": "H",
+    "index": 81
+  },
+  {
+    "code": "local_083",
+    "description": "Максимум: количество исходящих транзакций (выходные адреса)",
+    "known": true,
+    "group": "H",
+    "index": 82
+  },
+  {
+    "code": "local_084",
+    "description": "Стандартное отклонение: количество исходящих транзакций (выходные адреса)",
+    "known": true,
+    "group": "H",
+    "index": 83
+  },
+  {
+    "code": "local_085",
+    "description": "Среднее: количество исходящих транзакций (выходные адреса)",
+    "known": true,
+    "group": "H",
+    "index": 84
+  },
+  {
+    "code": "local_086",
+    "description": "Корреляция Пирсона с индексами: количество исходящих транзакций (выходные адреса)",
+    "known": true,
+    "group": "H",
+    "index": 85
+  },
+  {
+    "code": "local_087",
+    "description": "Корреляция Спирмена с индексами: количество исходящих транзакций (выходные адреса)",
+    "known": true,
+    "group": "H",
+    "index": 86
+  },
+  {
+    "code": "local_088",
+    "description": "Минимум: продолжительность активности (выходные адреса)",
+    "known": true,
+    "group": "H",
+    "index": 87
+  },
+  {
+    "code": "local_089",
+    "description": "Максимум: продолжительность активности (выходные адреса)",
+    "known": true,
+    "group": "H",
+    "index": 88
+  },
+  {
+    "code": "local_090",
+    "description": "Стандартное отклонение: продолжительность активности (выходные адреса)",
+    "known": true,
+    "group": "H",
+    "index": 89
+  },
+  {
+    "code": "local_091",
+    "description": "Среднее: продолжительность активности (выходные адреса)",
+    "known": true,
+    "group": "H",
+    "index": 90
+  },
+  {
+    "code": "local_092",
+    "description": "Корреляция Пирсона с индексами: продолжительность активности (выходные адреса)",
+    "known": true,
+    "group": "H",
+    "index": 91
+  },
+  {
+    "code": "local_093",
+    "description": "Корреляция Спирмена с индексами: продолжительность активности (выходные адреса)",
+    "known": true,
+    "group": "H",
+    "index": 92
+  },
+  {
+    "code": "network_001",
+    "description": "Минимум: объём (предшествующие транзакции)",
+    "known": true,
+    "group": "I",
+    "index": 93
+  },
+  {
+    "code": "network_002",
+    "description": "Максимум: объём (предшествующие транзакции)",
+    "known": true,
+    "group": "I",
+    "index": 94
+  },
+  {
+    "code": "network_003",
+    "description": "Стандартное отклонение: объём (предшествующие транзакции)",
+    "known": true,
+    "group": "I",
+    "index": 95
+  },
+  {
+    "code": "network_004",
+    "description": "Среднее: объём (предшествующие транзакции)",
+    "known": true,
+    "group": "I",
+    "index": 96
+  },
+  {
+    "code": "network_005",
+    "description": "Корреляция Пирсона с индексами: объём (предшествующие транзакции)",
+    "known": true,
+    "group": "I",
+    "index": 97
+  },
+  {
+    "code": "network_006",
+    "description": "Корреляция Спирмена с индексами: объём (предшествующие транзакции)",
+    "known": true,
+    "group": "I",
+    "index": 98
+  },
+  {
+    "code": "network_007",
+    "description": "Минимум: высота блока (предшествующие транзакции)",
+    "known": true,
+    "group": "I",
+    "index": 99
+  },
+  {
+    "code": "network_008",
+    "description": "Максимум: высота блока (предшествующие транзакции)",
+    "known": true,
+    "group": "I",
+    "index": 100
+  },
+  {
+    "code": "network_009",
+    "description": "Стандартное отклонение: высота блока (предшествующие транзакции)",
+    "known": true,
+    "group": "I",
+    "index": 101
+  },
+  {
+    "code": "network_010",
+    "description": "Среднее: высота блока (предшествующие транзакции)",
+    "known": true,
+    "group": "I",
+    "index": 102
+  },
+  {
+    "code": "network_011",
+    "description": "Корреляция Пирсона с индексами: высота блока (предшествующие транзакции)",
+    "known": true,
+    "group": "I",
+    "index": 103
+  },
+  {
+    "code": "network_012",
+    "description": "Корреляция Спирмена с индексами: высота блока (предшествующие транзакции)",
+    "known": true,
+    "group": "I",
+    "index": 104
+  },
+  {
+    "code": "network_013",
+    "description": "Минимум: комиссия (предшествующие транзакции)",
+    "known": true,
+    "group": "I",
+    "index": 105
+  },
+  {
+    "code": "network_014",
+    "description": "Максимум: комиссия (предшествующие транзакции)",
+    "known": true,
+    "group": "I",
+    "index": 106
+  },
+  {
+    "code": "network_015",
+    "description": "Стандартное отклонение: комиссия (предшествующие транзакции)",
+    "known": true,
+    "group": "I",
+    "index": 107
+  },
+  {
+    "code": "network_016",
+    "description": "Среднее: комиссия (предшествующие транзакции)",
+    "known": true,
+    "group": "I",
+    "index": 108
+  },
+  {
+    "code": "network_017",
+    "description": "Корреляция Пирсона с индексами: комиссия (предшествующие транзакции)",
+    "known": true,
+    "group": "I",
+    "index": 109
+  },
+  {
+    "code": "network_018",
+    "description": "Корреляция Спирмена с индексами: комиссия (предшествующие транзакции)",
+    "known": true,
+    "group": "I",
+    "index": 110
+  },
+  {
+    "code": "network_019",
+    "description": "Смысл не установлен",
+    "known": false,
+    "group": "I",
+    "index": 111
+  },
+  {
+    "code": "network_020",
+    "description": "Смысл не установлен",
+    "known": false,
+    "group": "I",
+    "index": 112
+  },
+  {
+    "code": "network_021",
+    "description": "Смысл не установлен",
+    "known": false,
+    "group": "I",
+    "index": 113
+  },
+  {
+    "code": "network_022",
+    "description": "Смысл не установлен",
+    "known": false,
+    "group": "I",
+    "index": 114
+  },
+  {
+    "code": "network_023",
+    "description": "Смысл не установлен",
+    "known": false,
+    "group": "I",
+    "index": 115
+  },
+  {
+    "code": "network_024",
+    "description": "Смысл не установлен",
+    "known": false,
+    "group": "I",
+    "index": 116
+  },
+  {
+    "code": "network_025",
+    "description": "Минимум: количество входов (предшествующие транзакции)",
+    "known": true,
+    "group": "I",
+    "index": 117
+  },
+  {
+    "code": "network_026",
+    "description": "Максимум: количество входов (предшествующие транзакции)",
+    "known": true,
+    "group": "I",
+    "index": 118
+  },
+  {
+    "code": "network_027",
+    "description": "Стандартное отклонение: количество входов (предшествующие транзакции)",
+    "known": true,
+    "group": "I",
+    "index": 119
+  },
+  {
+    "code": "network_028",
+    "description": "Среднее: количество входов (предшествующие транзакции)",
+    "known": true,
+    "group": "I",
+    "index": 120
+  },
+  {
+    "code": "network_029",
+    "description": "Корреляция Пирсона с индексами: количество входов (предшествующие транзакции)",
+    "known": true,
+    "group": "I",
+    "index": 121
+  },
+  {
+    "code": "network_030",
+    "description": "Корреляция Спирмена с индексами: количество входов (предшествующие транзакции)",
+    "known": true,
+    "group": "I",
+    "index": 122
+  },
+  {
+    "code": "network_031",
+    "description": "Минимум: количество выходов (предшествующие транзакции)",
+    "known": true,
+    "group": "I",
+    "index": 123
+  },
+  {
+    "code": "network_032",
+    "description": "Максимум: количество выходов (предшествующие транзакции)",
+    "known": true,
+    "group": "I",
+    "index": 124
+  },
+  {
+    "code": "network_033",
+    "description": "Стандартное отклонение: количество выходов (предшествующие транзакции)",
+    "known": true,
+    "group": "I",
+    "index": 125
+  },
+  {
+    "code": "network_034",
+    "description": "Среднее: количество выходов (предшествующие транзакции)",
+    "known": true,
+    "group": "I",
+    "index": 126
+  },
+  {
+    "code": "network_035",
+    "description": "Корреляция Пирсона с индексами: количество выходов (предшествующие транзакции)",
+    "known": true,
+    "group": "I",
+    "index": 127
+  },
+  {
+    "code": "network_036",
+    "description": "Корреляция Спирмена с индексами: количество выходов (предшествующие транзакции)",
+    "known": true,
+    "group": "I",
+    "index": 128
+  },
+  {
+    "code": "network_037",
+    "description": "Минимум: объём (последующие транзакции)",
+    "known": true,
+    "group": "O",
+    "index": 129
+  },
+  {
+    "code": "network_038",
+    "description": "Максимум: объём (последующие транзакции)",
+    "known": true,
+    "group": "O",
+    "index": 130
+  },
+  {
+    "code": "network_039",
+    "description": "Стандартное отклонение: объём (последующие транзакции)",
+    "known": true,
+    "group": "O",
+    "index": 131
+  },
+  {
+    "code": "network_040",
+    "description": "Среднее: объём (последующие транзакции)",
+    "known": true,
+    "group": "O",
+    "index": 132
+  },
+  {
+    "code": "network_041",
+    "description": "Корреляция Пирсона с индексами: объём (последующие транзакции)",
+    "known": true,
+    "group": "O",
+    "index": 133
+  },
+  {
+    "code": "network_042",
+    "description": "Корреляция Спирмена с индексами: объём (последующие транзакции)",
+    "known": true,
+    "group": "O",
+    "index": 134
+  },
+  {
+    "code": "network_043",
+    "description": "Минимум: высота блока (последующие транзакции)",
+    "known": true,
+    "group": "O",
+    "index": 135
+  },
+  {
+    "code": "network_044",
+    "description": "Максимум: высота блока (последующие транзакции)",
+    "known": true,
+    "group": "O",
+    "index": 136
+  },
+  {
+    "code": "network_045",
+    "description": "Стандартное отклонение: высота блока (последующие транзакции)",
+    "known": true,
+    "group": "O",
+    "index": 137
+  },
+  {
+    "code": "network_046",
+    "description": "Среднее: высота блока (последующие транзакции)",
+    "known": true,
+    "group": "O",
+    "index": 138
+  },
+  {
+    "code": "network_047",
+    "description": "Корреляция Пирсона с индексами: высота блока (последующие транзакции)",
+    "known": true,
+    "group": "O",
+    "index": 139
+  },
+  {
+    "code": "network_048",
+    "description": "Корреляция Спирмена с индексами: высота блока (последующие транзакции)",
+    "known": true,
+    "group": "O",
+    "index": 140
+  },
+  {
+    "code": "network_049",
+    "description": "Минимум: комиссия (последующие транзакции)",
+    "known": true,
+    "group": "O",
+    "index": 141
+  },
+  {
+    "code": "network_050",
+    "description": "Максимум: комиссия (последующие транзакции)",
+    "known": true,
+    "group": "O",
+    "index": 142
+  },
+  {
+    "code": "network_051",
+    "description": "Стандартное отклонение: комиссия (последующие транзакции)",
+    "known": true,
+    "group": "O",
+    "index": 143
+  },
+  {
+    "code": "network_052",
+    "description": "Среднее: комиссия (последующие транзакции)",
+    "known": true,
+    "group": "O",
+    "index": 144
+  },
+  {
+    "code": "network_053",
+    "description": "Корреляция Пирсона с индексами: комиссия (последующие транзакции)",
+    "known": true,
+    "group": "O",
+    "index": 145
+  },
+  {
+    "code": "network_054",
+    "description": "Корреляция Спирмена с индексами: комиссия (последующие транзакции)",
+    "known": true,
+    "group": "O",
+    "index": 146
+  },
+  {
+    "code": "network_055",
+    "description": "Смысл не установлен",
+    "known": false,
+    "group": "O",
+    "index": 147
+  },
+  {
+    "code": "network_056",
+    "description": "Смысл не установлен",
+    "known": false,
+    "group": "O",
+    "index": 148
+  },
+  {
+    "code": "network_057",
+    "description": "Смысл не установлен",
+    "known": false,
+    "group": "O",
+    "index": 149
+  },
+  {
+    "code": "network_058",
+    "description": "Смысл не установлен",
+    "known": false,
+    "group": "O",
+    "index": 150
+  },
+  {
+    "code": "network_059",
+    "description": "Смысл не установлен",
+    "known": false,
+    "group": "O",
+    "index": 151
+  },
+  {
+    "code": "network_060",
+    "description": "Смысл не установлен",
+    "known": false,
+    "group": "O",
+    "index": 152
+  },
+  {
+    "code": "network_061",
+    "description": "Минимум: количество входов (последующие транзакции)",
+    "known": true,
+    "group": "O",
+    "index": 153
+  },
+  {
+    "code": "network_062",
+    "description": "Максимум: количество входов (последующие транзакции)",
+    "known": true,
+    "group": "O",
+    "index": 154
+  },
+  {
+    "code": "network_063",
+    "description": "Стандартное отклонение: количество входов (последующие транзакции)",
+    "known": true,
+    "group": "O",
+    "index": 155
+  },
+  {
+    "code": "network_064",
+    "description": "Среднее: количество входов (последующие транзакции)",
+    "known": true,
+    "group": "O",
+    "index": 156
+  },
+  {
+    "code": "network_065",
+    "description": "Корреляция Пирсона с индексами: количество входов (последующие транзакции)",
+    "known": true,
+    "group": "O",
+    "index": 157
+  },
+  {
+    "code": "network_066",
+    "description": "Корреляция Спирмена с индексами: количество входов (последующие транзакции)",
+    "known": true,
+    "group": "O",
+    "index": 158
+  },
+  {
+    "code": "network_067",
+    "description": "Минимум: количество выходов (последующие транзакции)",
+    "known": true,
+    "group": "O",
+    "index": 159
+  },
+  {
+    "code": "network_068",
+    "description": "Максимум: количество выходов (последующие транзакции)",
+    "known": true,
+    "group": "O",
+    "index": 160
+  },
+  {
+    "code": "network_069",
+    "description": "Стандартное отклонение: количество выходов (последующие транзакции)",
+    "known": true,
+    "group": "O",
+    "index": 161
+  },
+  {
+    "code": "network_070",
+    "description": "Среднее: количество выходов (последующие транзакции)",
+    "known": true,
+    "group": "O",
+    "index": 162
+  },
+  {
+    "code": "network_071",
+    "description": "Корреляция Пирсона с индексами: количество выходов (последующие транзакции)",
+    "known": true,
+    "group": "O",
+    "index": 163
+  },
+  {
+    "code": "network_072",
+    "description": "Корреляция Спирмена с индексами: количество выходов (последующие транзакции)",
+    "known": true,
+    "group": "O",
+    "index": 164
+  }
+]
